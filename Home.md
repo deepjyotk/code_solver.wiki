@@ -1,6 +1,6 @@
 ## Abstract
 
-This project is a sophisticated app built with Flutter that can create code from images of problem statements. It uses Flutter Bloc for managing the app's state smoothly and includes Google's ML Kit and OpenAI's GPT-4 to help solve problems more effectively. The app is well-organized into different layers, making it easy to maintain and expand.
+Mobile app built with Flutter that can create code from images of problem statements. It uses Flutter Bloc for managing the app's state smoothly and includes Google's ML Kit and OpenAI's GPT-4 to help solve problems more effectively. The app is well-organized into different layers, making it easy to maintain and expand.
 
 
 ## Project Features
